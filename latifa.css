@@ -1,0 +1,98 @@
+body {
+    background-color: #F8F4F9; /* Warna latar belakang lembut (lavender muda) */
+    font-family: 'Playfair Display', serif; /* Font elegan */
+    color: #4A4A6A; /* Warna teks gelap yang elegan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #FFFFFF; /* Kotak putih bersih */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Bayangan elegan */
+    max-width: 90%;
+    width: 450px;
+}
+
+.elegant-text {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #8A2BE2; /* Aksen warna ungu kebiruan (Violet) */
+    margin-bottom: 30px;
+}
+
+/* Tombol Awal (Kotak Misteri) */
+.mystery-button {
+    background-color: #8A2BE2; /* Warna Violet */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(138, 43, 226, 0.4);
+}
+
+.mystery-button:hover {
+    background-color: #6A1AAB; /* Warna ungu lebih gelap saat hover */
+    transform: translateY(-3px); /* Efek sedikit terangkat */
+}
+
+/* Pesan Tersembunyi */
+.hidden {
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #E0E0E0;
+    border-radius: 10px;
+    background-color: #fff9ff;
+    animation: fadeIn 1s ease-in-out; /* Animasi saat muncul */
+}
+
+.reveal-text {
+    font-size: 1.2em;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.detail-message {
+    font-style: italic;
+    color: #6A6A8A;
+}
+
+/* Tombol Kejutan Kedua */
+.final-button {
+    margin-top: 20px;
+    background-color: #FF69B4; /* Warna Pink Cerah (Hot Pink) */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.final-button:hover {
+    background-color: #FF4A9A;
+}
+
+/* Animasi Fade In */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Emoji untuk visual */
+.emoji {
+    margin-left: 5px;
+}
